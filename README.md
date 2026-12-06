@@ -1,5 +1,7 @@
 # CRFW site
 
+> **Superseded.** This repo is the first attempt at the site (April 2026). The live site is **https://crfw.place**, built from `dylwar27/crfw-quartz`, which replaced this one on 2026-08-24. Kept for history; do not deploy or extend it. Since 2026-12-05 `public/_redirects` sends every path on crfw-site.pages.dev to crfw.place.
+
 A timeline site for the work of Colin Ward (CRFW / killd by / alphabets). Memorial archive curated by his brother Dyl.
 
 **Live:** https://dylwar27.github.io/crfw-site/ — work in progress. The site is public but `robots.txt` asks search engines not to index it yet; share the URL directly while curation is underway.

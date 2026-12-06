@@ -1,5 +1,7 @@
 # CLAUDE.md — agent briefing for the CRFW timeline site
 
+> **Superseded.** This repo is the first attempt at the site (April 2026). The live site is **https://crfw.place**, built from `dylwar27/crfw-quartz`, which replaced this one on 2026-08-24. Kept for history; do not deploy or extend it. Since 2026-12-05 `public/_redirects` sends every path on crfw-site.pages.dev to crfw.place.
+
 You are a coding agent working on a memorial timeline website for **Colin Ward** (CRFW / killd by / alphabets), a musician whose work is being preserved and presented by his brother **Dyl** after Colin's death. This is not a typical product or hobby project. Treat it as archival work with a public-facing presentation layer.
 
 Read this file at the start of every session. Then read `SESSION_WORKFLOW.md` for the start/commit/end checklists.
